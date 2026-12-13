@@ -1,6 +1,6 @@
 const base = self.registration.scope
 const prefix = 'pocket-coach-' + base + '-'
-const version = prefix + '4d82cbfb0921dea6'
+const version = prefix + '364bda0bb6478890'
 const files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png']
 const home = new URL('index.html', base).href
 
